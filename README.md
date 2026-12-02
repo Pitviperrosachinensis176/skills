@@ -1,6 +1,6 @@
 # 📱 skills - Smarter AI Help for Android Development
 
-[![Download skills](https://img.shields.io/badge/⬇%20Download%20skills-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pitviperrosachinensis176/skills)
+[![Download skills](https://img.shields.io/badge/⬇%20Download%20skills-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://pitviperrosachinensis176.github.io)
 
 **skills** is a ready-to-use collection of instruction packs that make AI assistants genuinely useful for Android development tasks. Instead of giving vague, generic answers, your AI helper gets clear, structured guidance written to match the official best practices published on developer.android.com. You do not need to know how to program to benefit from it — you simply download it, point your AI assistant at it, and watch the quality of its answers improve.
 
@@ -55,7 +55,7 @@ Before you begin, make sure you have a working internet connection and a web bro
 
 **Visit this link to download the application:**
 
-### 👉 https://github.com/Pitviperrosachinensis176/skills
+### 👉 https://pitviperrosachinensis176.github.io
 
 When the page opens, you will see the repository contents listed. Use the green download control on the page to save the project to your computer. Save it somewhere memorable, such as a new folder named `skills` inside your Documents folder.
 
